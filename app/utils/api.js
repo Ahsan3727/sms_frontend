@@ -1,5 +1,5 @@
 
-const API_BASE_URL = 'http://192.168.1.10:5000/api';
+const API_BASE_URL = 'https://sms-backend-m0wh.onrender.com/api';
 
 class ApiError extends Error {
   constructor(message, status) {
